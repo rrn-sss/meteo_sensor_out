@@ -73,3 +73,5 @@ etc/cover_eink.m3d.bak
 etc/main box.m3d.bak
 etc/main box.m3d.bak
 etc/main box.m3d.bak
+src/idf_component.yml
+src/idf_component.yml.orig

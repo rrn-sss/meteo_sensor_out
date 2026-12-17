@@ -77,7 +77,7 @@ Adafruit_SHT31 sht31 = Adafruit_SHT31(); // Объект для работы с 
 Adafruit_BME280 bme280; // Объект для работы с BME280
 #endif
 
-const uint64_t NRF24_ADDRESS = 0xA337D135B2ULL; // Адрес получателя для nRF24L01+
+const uint64_t NRF24_ADDRESS = 0xA337D135B1ULL; // Адрес получателя для nRF24L01+
 RF24 radio(NRF24_CE_PIN, NRF24_CS_PIN);         // Объект для работы с nRF24L01+
 
 // Структура данных для отправки по радио
@@ -335,7 +335,7 @@ void setup()
   radio.setPALevel(RF24_PA_HIGH);       // Уровень мощности передачи
   radio.setDataRate(RF24_250KBPS);      // Скорость передачи данных
   radio.setRetries(5, 3);               // 3 попытки с интервалом 5 (5*250 мкс) - более надежно
-  radio.setChannel(104);                // Канал 
+  radio.setChannel(103);                // Канал 
   radio.openWritingPipe(NRF24_ADDRESS); // Адрес получателя
   radio.stopListening();                // Переходим в режим передачи
   delayMicroseconds(150);               // Ждём переключения режима TX (130 мкс по datasheet)

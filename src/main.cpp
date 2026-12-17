@@ -335,7 +335,7 @@ void setup()
   radio.setPALevel(RF24_PA_HIGH);       // Уровень мощности передачи
   radio.setDataRate(RF24_250KBPS);      // Скорость передачи данных
   radio.setRetries(5, 3);               // 3 попытки с интервалом 5 (5*250 мкс) - более надежно
-  radio.setChannel(103);                // Канал 103 (2503 MHz)
+  radio.setChannel(104);                // Канал 
   radio.openWritingPipe(NRF24_ADDRESS); // Адрес получателя
   radio.stopListening();                // Переходим в режим передачи
   delayMicroseconds(150);               // Ждём переключения режима TX (130 мкс по datasheet)

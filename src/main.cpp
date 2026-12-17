@@ -77,7 +77,7 @@ Adafruit_SHT31 sht31 = Adafruit_SHT31(); // Объект для работы с 
 Adafruit_BME280 bme280; // Объект для работы с BME280
 #endif
 
-const uint64_t NRF24_ADDRESS = 0xA337D135B1ULL; // Адрес получателя для nRF24L01+
+const uint64_t NRF24_ADDRESS = 0xA337D135B2ULL; // Адрес получателя для nRF24L01+
 RF24 radio(NRF24_CE_PIN, NRF24_CS_PIN);         // Объект для работы с nRF24L01+
 
 // Структура данных для отправки по радио
